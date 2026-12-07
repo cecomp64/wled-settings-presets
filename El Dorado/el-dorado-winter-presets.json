@@ -1,0 +1,3729 @@
+{
+    "52": {
+        "bri": 170,
+        "mainseg": 0,
+        "n": "Glacier",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        150,
+                        205,
+                        255
+                    ],
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        0,
+                        45,
+                        130
+                    ]
+                ],
+                "frz": false,
+                "fx": 67,
+                "grp": 1,
+                "id": 0,
+                "ix": 110,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 970,
+                "sx": 35
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "53": {
+        "bri": 170,
+        "mainseg": 0,
+        "n": "First Snow",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        215,
+                        232,
+                        255
+                    ],
+                    [
+                        0,
+                        45,
+                        130
+                    ],
+                    [
+                        150,
+                        205,
+                        255
+                    ]
+                ],
+                "frz": false,
+                "fx": 80,
+                "grp": 1,
+                "id": 0,
+                "ix": 150,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": true,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 970,
+                "sx": 50
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "54": {
+        "bri": 165,
+        "mainseg": 0,
+        "n": "Frozen Lake",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        215,
+                        232,
+                        255
+                    ],
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        0,
+                        45,
+                        130
+                    ]
+                ],
+                "frz": false,
+                "fx": 75,
+                "grp": 1,
+                "id": 0,
+                "ix": 128,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 970,
+                "sx": 35
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "55": {
+        "bri": 165,
+        "mainseg": 0,
+        "n": "Diamond Dust",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        0,
+                        45,
+                        130
+                    ],
+                    [
+                        215,
+                        232,
+                        255
+                    ]
+                ],
+                "frz": false,
+                "fx": 87,
+                "grp": 1,
+                "id": 0,
+                "ix": 70,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 970,
+                "sx": 20
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "56": {
+        "bri": 180,
+        "mainseg": 0,
+        "n": "Winter Aurora",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        150,
+                        205,
+                        255
+                    ],
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        0,
+                        190,
+                        225
+                    ]
+                ],
+                "frz": false,
+                "fx": 38,
+                "grp": 1,
+                "id": 0,
+                "ix": 130,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 970,
+                "sx": 28
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "57": {
+        "bri": 170,
+        "mainseg": 0,
+        "n": "Blue Hour",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        150,
+                        205,
+                        255
+                    ],
+                    [
+                        0,
+                        40,
+                        170
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 2,
+                "grp": 1,
+                "id": 0,
+                "ix": 255,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 0,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 970,
+                "sx": 20
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "58": {
+        "bri": 180,
+        "mainseg": 0,
+        "n": "Ice Comet",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        215,
+                        232,
+                        255
+                    ],
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        0,
+                        30,
+                        95
+                    ]
+                ],
+                "frz": false,
+                "fx": 77,
+                "grp": 1,
+                "id": 0,
+                "ix": 200,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 970,
+                "sx": 40
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "59": {
+        "bri": 180,
+        "mainseg": 0,
+        "n": "Icy C9 Bulbs",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        215,
+                        232,
+                        255
+                    ],
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        150,
+                        205,
+                        255
+                    ]
+                ],
+                "frz": false,
+                "fx": 84,
+                "grp": 2,
+                "id": 0,
+                "ix": 0,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 0,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 3,
+                "start": 0,
+                "stop": 970,
+                "sx": 128
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "60": {
+        "bri": 150,
+        "mainseg": 0,
+        "n": "White Christmas",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        215,
+                        232,
+                        255
+                    ],
+                    [
+                        80,
+                        135,
+                        220
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 106,
+                "grp": 1,
+                "id": 0,
+                "ix": 150,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 2,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 970,
+                "sx": 60
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "61": {
+        "n": "Winter Wonderland",
+        "on": true,
+        "playlist": {
+            "ps": [
+                52,
+                53,
+                56,
+                54,
+                57,
+                58
+            ],
+            "dur": [
+                1800,
+                1800,
+                1800,
+                1800,
+                1200,
+                1200
+            ],
+            "transition": [
+                60,
+                60,
+                60,
+                60,
+                60,
+                60
+            ],
+            "repeat": 0,
+            "end": 0
+        }
+    },
+    "62": {
+        "n": "Icy Christmas",
+        "on": true,
+        "playlist": {
+            "ps": [
+                60,
+                59,
+                53,
+                55,
+                58,
+                52
+            ],
+            "dur": [
+                1800,
+                1800,
+                1800,
+                1800,
+                1200,
+                1800
+            ],
+            "transition": [
+                60,
+                60,
+                60,
+                60,
+                60,
+                60
+            ],
+            "repeat": 0,
+            "end": 0
+        }
+    },
+    "63": {
+        "bri": 170,
+        "mainseg": 0,
+        "n": "Glacier (Partial)",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        150,
+                        205,
+                        255
+                    ],
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        0,
+                        45,
+                        130
+                    ]
+                ],
+                "frz": false,
+                "fx": 67,
+                "grp": 1,
+                "id": 0,
+                "ix": 110,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 122,
+                "stop": 970,
+                "sx": 35
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 1,
+                "ix": 110,
+                "m12": 0,
+                "mi": false,
+                "n": "North off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 122,
+                "sx": 35
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 2,
+                "ix": 110,
+                "m12": 0,
+                "mi": false,
+                "n": "West off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 720,
+                "stop": 782,
+                "sx": 35
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "64": {
+        "bri": 170,
+        "mainseg": 0,
+        "n": "First Snow (Partial)",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        215,
+                        232,
+                        255
+                    ],
+                    [
+                        0,
+                        45,
+                        130
+                    ],
+                    [
+                        150,
+                        205,
+                        255
+                    ]
+                ],
+                "frz": false,
+                "fx": 80,
+                "grp": 1,
+                "id": 0,
+                "ix": 150,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": true,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 122,
+                "stop": 970,
+                "sx": 50
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 1,
+                "ix": 150,
+                "m12": 0,
+                "mi": false,
+                "n": "North off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 122,
+                "sx": 50
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 2,
+                "ix": 150,
+                "m12": 0,
+                "mi": false,
+                "n": "West off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 720,
+                "stop": 782,
+                "sx": 50
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "65": {
+        "bri": 165,
+        "mainseg": 0,
+        "n": "Frozen Lake (Partial)",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        215,
+                        232,
+                        255
+                    ],
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        0,
+                        45,
+                        130
+                    ]
+                ],
+                "frz": false,
+                "fx": 75,
+                "grp": 1,
+                "id": 0,
+                "ix": 128,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 122,
+                "stop": 970,
+                "sx": 35
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 1,
+                "ix": 128,
+                "m12": 0,
+                "mi": false,
+                "n": "North off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 122,
+                "sx": 35
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 2,
+                "ix": 128,
+                "m12": 0,
+                "mi": false,
+                "n": "West off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 720,
+                "stop": 782,
+                "sx": 35
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "66": {
+        "bri": 165,
+        "mainseg": 0,
+        "n": "Diamond Dust (Partial)",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        0,
+                        45,
+                        130
+                    ],
+                    [
+                        215,
+                        232,
+                        255
+                    ]
+                ],
+                "frz": false,
+                "fx": 87,
+                "grp": 1,
+                "id": 0,
+                "ix": 70,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 122,
+                "stop": 970,
+                "sx": 20
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 1,
+                "ix": 70,
+                "m12": 0,
+                "mi": false,
+                "n": "North off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 122,
+                "sx": 20
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 2,
+                "ix": 70,
+                "m12": 0,
+                "mi": false,
+                "n": "West off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 720,
+                "stop": 782,
+                "sx": 20
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "67": {
+        "bri": 180,
+        "mainseg": 0,
+        "n": "Winter Aurora (Partial)",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        150,
+                        205,
+                        255
+                    ],
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        0,
+                        190,
+                        225
+                    ]
+                ],
+                "frz": false,
+                "fx": 38,
+                "grp": 1,
+                "id": 0,
+                "ix": 130,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 122,
+                "stop": 970,
+                "sx": 28
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 1,
+                "ix": 130,
+                "m12": 0,
+                "mi": false,
+                "n": "North off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 122,
+                "sx": 28
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 2,
+                "ix": 130,
+                "m12": 0,
+                "mi": false,
+                "n": "West off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 720,
+                "stop": 782,
+                "sx": 28
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "68": {
+        "bri": 170,
+        "mainseg": 0,
+        "n": "Blue Hour (Partial)",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        150,
+                        205,
+                        255
+                    ],
+                    [
+                        0,
+                        40,
+                        170
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 2,
+                "grp": 1,
+                "id": 0,
+                "ix": 255,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 0,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 122,
+                "stop": 970,
+                "sx": 20
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 1,
+                "ix": 255,
+                "m12": 0,
+                "mi": false,
+                "n": "North off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 122,
+                "sx": 20
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 2,
+                "ix": 255,
+                "m12": 0,
+                "mi": false,
+                "n": "West off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 720,
+                "stop": 782,
+                "sx": 20
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "69": {
+        "bri": 180,
+        "mainseg": 0,
+        "n": "Ice Comet (Partial)",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        215,
+                        232,
+                        255
+                    ],
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        0,
+                        30,
+                        95
+                    ]
+                ],
+                "frz": false,
+                "fx": 77,
+                "grp": 1,
+                "id": 0,
+                "ix": 200,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 4,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 122,
+                "stop": 970,
+                "sx": 40
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 1,
+                "ix": 200,
+                "m12": 0,
+                "mi": false,
+                "n": "North off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 122,
+                "sx": 40
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 2,
+                "ix": 200,
+                "m12": 0,
+                "mi": false,
+                "n": "West off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 720,
+                "stop": 782,
+                "sx": 40
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "70": {
+        "bri": 180,
+        "mainseg": 0,
+        "n": "Icy C9 Bulbs (Partial)",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        215,
+                        232,
+                        255
+                    ],
+                    [
+                        0,
+                        110,
+                        255
+                    ],
+                    [
+                        150,
+                        205,
+                        255
+                    ]
+                ],
+                "frz": false,
+                "fx": 84,
+                "grp": 2,
+                "id": 0,
+                "ix": 0,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 0,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 3,
+                "start": 122,
+                "stop": 970,
+                "sx": 128
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 1,
+                "ix": 0,
+                "m12": 0,
+                "mi": false,
+                "n": "North off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 122,
+                "sx": 128
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 2,
+                "ix": 0,
+                "m12": 0,
+                "mi": false,
+                "n": "West off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 720,
+                "stop": 782,
+                "sx": 128
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "71": {
+        "bri": 150,
+        "mainseg": 0,
+        "n": "White Christmas (Partial)",
+        "on": true,
+        "seg": [
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        215,
+                        232,
+                        255
+                    ],
+                    [
+                        80,
+                        135,
+                        220
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 106,
+                "grp": 1,
+                "id": 0,
+                "ix": 150,
+                "m12": 0,
+                "mi": false,
+                "n": "",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": true,
+                "pal": 2,
+                "rev": false,
+                "sel": true,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 122,
+                "stop": 970,
+                "sx": 60
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 1,
+                "ix": 150,
+                "m12": 0,
+                "mi": false,
+                "n": "North off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 0,
+                "stop": 122,
+                "sx": 60
+            },
+            {
+                "bri": 255,
+                "c1": 128,
+                "c2": 128,
+                "c3": 16,
+                "cct": 127,
+                "col": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "frz": false,
+                "fx": 0,
+                "grp": 1,
+                "id": 2,
+                "ix": 150,
+                "m12": 0,
+                "mi": false,
+                "n": "West off",
+                "o1": false,
+                "o2": false,
+                "o3": false,
+                "of": 0,
+                "on": false,
+                "pal": 0,
+                "rev": false,
+                "sel": false,
+                "set": 0,
+                "si": 0,
+                "spc": 0,
+                "start": 720,
+                "stop": 782,
+                "sx": 60
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            },
+            {
+                "stop": 0
+            }
+        ],
+        "transition": 50
+    },
+    "72": {
+        "n": "Winter (Partial)",
+        "on": true,
+        "playlist": {
+            "ps": [
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71
+            ],
+            "dur": [
+                1800,
+                1800,
+                1800,
+                1800,
+                1800,
+                1800,
+                1800,
+                1800,
+                1800
+            ],
+            "transition": [
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60
+            ],
+            "repeat": 0,
+            "end": 0
+        }
+    },
+    "37": {
+        "n": "Layout: Whole House",
+        "on": true,
+        "mainseg": 0,
+        "seg": [
+            {
+                "id": 0,
+                "start": 0,
+                "stop": 970,
+                "on": true
+            },
+            {
+                "id": 1,
+                "stop": 0
+            },
+            {
+                "id": 2,
+                "stop": 0
+            },
+            {
+                "id": 3,
+                "stop": 0
+            }
+        ]
+    },
+    "38": {
+        "n": "Layout: Split (N/E/S/W)",
+        "on": true,
+        "mainseg": 0,
+        "seg": [
+            {
+                "id": 0,
+                "start": 0,
+                "stop": 245,
+                "on": true
+            },
+            {
+                "id": 1,
+                "start": 245,
+                "stop": 465,
+                "on": true
+            },
+            {
+                "id": 2,
+                "start": 465,
+                "stop": 720,
+                "on": true
+            },
+            {
+                "id": 3,
+                "start": 720,
+                "stop": 970,
+                "on": true
+            }
+        ]
+    },
+    "39": {
+        "n": "Layout: North Only",
+        "on": true,
+        "mainseg": 0,
+        "seg": [
+            {
+                "id": 0,
+                "start": 0,
+                "stop": 245,
+                "on": true
+            },
+            {
+                "id": 1,
+                "start": 245,
+                "stop": 465,
+                "on": false
+            },
+            {
+                "id": 2,
+                "start": 465,
+                "stop": 720,
+                "on": false
+            },
+            {
+                "id": 3,
+                "start": 720,
+                "stop": 970,
+                "on": false
+            }
+        ]
+    },
+    "40": {
+        "n": "Layout: East Only",
+        "on": true,
+        "mainseg": 0,
+        "seg": [
+            {
+                "id": 0,
+                "start": 0,
+                "stop": 245,
+                "on": false
+            },
+            {
+                "id": 1,
+                "start": 245,
+                "stop": 465,
+                "on": true
+            },
+            {
+                "id": 2,
+                "start": 465,
+                "stop": 720,
+                "on": false
+            },
+            {
+                "id": 3,
+                "start": 720,
+                "stop": 970,
+                "on": false
+            }
+        ]
+    },
+    "41": {
+        "n": "Layout: South Only",
+        "on": true,
+        "mainseg": 0,
+        "seg": [
+            {
+                "id": 0,
+                "start": 0,
+                "stop": 245,
+                "on": false
+            },
+            {
+                "id": 1,
+                "start": 245,
+                "stop": 465,
+                "on": false
+            },
+            {
+                "id": 2,
+                "start": 465,
+                "stop": 720,
+                "on": true
+            },
+            {
+                "id": 3,
+                "start": 720,
+                "stop": 970,
+                "on": false
+            }
+        ]
+    },
+    "42": {
+        "n": "Layout: West Only",
+        "on": true,
+        "mainseg": 0,
+        "seg": [
+            {
+                "id": 0,
+                "start": 0,
+                "stop": 245,
+                "on": false
+            },
+            {
+                "id": 1,
+                "start": 245,
+                "stop": 465,
+                "on": false
+            },
+            {
+                "id": 2,
+                "start": 465,
+                "stop": 720,
+                "on": false
+            },
+            {
+                "id": 3,
+                "start": 720,
+                "stop": 970,
+                "on": true
+            }
+        ]
+    },
+    "51": {
+        "n": "Lights Off",
+        "on": false
+    }
+}

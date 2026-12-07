@@ -45,7 +45,7 @@ To control the whole house, use the **side controller**. The front's own UI only
 
 ## Presets (side controller)
 
-Halloween presets (IDs 1–8) live in `el-dorado-halloween-presets.json`, Thanksgiving presets (IDs 43–50) in `el-dorado-thanksgiving-presets.json`, and everything else in `el-dorado-primary-presets.json`. Every file includes the layout presets (37–42), so each works on its own. Restoring presets replaces all of them, so to restore everything, merge the files first (the layout entries are identical and the other IDs don't overlap).
+Halloween presets (IDs 1–8) live in `el-dorado-halloween-presets.json`, Thanksgiving presets (IDs 43–50) in `el-dorado-thanksgiving-presets.json`, winter and Christmas presets (IDs 52–72) in `el-dorado-winter-presets.json`, and everything else in `el-dorado-primary-presets.json`. Every file includes the layout presets (37–42), so each works on its own. Restoring presets replaces all of them, so to restore everything, merge the files first (the layout entries are identical and the other IDs don't overlap).
 
 ### Thanksgiving (IDs 43–50)
 
@@ -65,6 +65,29 @@ Oranges, maroons, browns and harvest gold, with slow effects and 4–6 s crossfa
 - The Autumn palette (45) includes a few yellow-green tones, like leaves still turning. If you want strictly orange, maroon and brown, switch 45 to the Color Gradient palette.
 - Browns on LEDs look like dim amber or chestnut. They read best next to the brighter oranges.
 - **51 Lights Off** turns the lights off. It's in every presets file, so the 11 PM timer works whichever file is restored.
+
+### Winter & Christmas (IDs 52–72)
+
+Ice white, pale blue, azure and navy, with no warm colors and 5–6 s crossfades.
+
+| ID | Name | Notes |
+|---|---|---|
+| 52 | Glacier | Colorwaves drifting through pale blue, azure and navy |
+| 53 | First Snow | Twinklefox in ice white and pale blue over dim navy |
+| 54 | Frozen Lake | Lake effect, a slow blue-white ripple |
+| 55 | Diamond Dust | Azure-to-navy gradient with ice-white glints (Glitter) |
+| 56 | Winter Aurora | Aurora waves of pale blue, azure and cyan |
+| 57 | Blue Hour | Slow Breathe between pale blue and sapphire |
+| 58 | Ice Comet | Meteor Smooth, one white comet circling the house over deep navy |
+| 59 | Icy C9 Bulbs | Static bulbs in ice white, azure and pale blue: 2 LEDs lit, 3 dark (Grouping 2, Spacing 3) |
+| 60 | White Christmas | Ice-white Twinkleup over soft blue |
+| 61 | **Winter Wonderland** | Looping playlist: 52 → 53 → 56 → 54 → 57 → 58, 2–3 min each |
+| 62 | **Icy Christmas** | Looping playlist: 60 → 59 → 53 → 55 → 58 → 52, 2–3 min each |
+
+**Parts of North and West dark:** 63–71 are copies of 52–60, in the same order, named "(Partial)". The effect runs on LEDs 122–969 as segment 0. The first half of North (0–121) is segment 1, switched off. The first quarter of West (720–781) is segment 2, a switched-off Solid segment that overlaps segment 0 and blacks it out, so the effect continues in step on the far side. Keep segment 2 on Solid and above segment 0 in number. **72 Winter (Partial)** loops all nine, 3 min each with 6 s crossfades. Applying any of 52–60 lights the whole house again.
+
+- Keep **Cool** ticked on First Snow (53 and 64). Without it, Twinklefox shifts warm as each twinkle fades.
+- To run one of these shows at sunset, restore the winter presets and set the sunset timer's preset to 61, 62 or 72.
 
 ## Schedule (North controller)
 
