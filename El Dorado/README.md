@@ -91,7 +91,7 @@ Ice white, pale blue, azure and navy, with no warm colors and 5–6 s crossfades
 
 ## Schedule (North controller)
 
-- **Sunset:** applies preset 50 (Thanksgiving Gathering) every day. To use a different show, change the sunset timer's preset in Config → Time & Macros.
+- **Sunset:** applies preset 72 (Winter (Partial)) every day. The winter presets must be restored for this to work. To use a different show, change the sunset timer's preset in Config → Time & Macros.
 - **11:00 PM:** applies preset 51 (Lights Off) every day.
 - The time server is on (`0.wled.pool.ntp.org`, US-Pacific with daylight saving). The location is San Jose city center (37.34, -121.89), which is close enough for sunset times.
 - Timer order matters on this firmware (0.14.4). The list in `cfg.json` fills the regular slots first, then the **second-to-last hour-255 entry is sunrise and the last is sunset**. A sunset entry listed first ends up as sunrise. Check the result in Config → Time & Macros after editing.
