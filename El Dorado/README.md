@@ -45,7 +45,7 @@ To control the whole house, use the **side controller**. The front's own UI only
 
 ## Presets (side controller)
 
-Halloween presets (IDs 1–8) live in `el-dorado-halloween-presets.json`, Thanksgiving presets (IDs 43–50) in `el-dorado-thanksgiving-presets.json`, winter and Christmas presets (IDs 52–72) in `el-dorado-winter-presets.json`, and everything else in `el-dorado-primary-presets.json`. Every file includes the layout presets (37–42), so each works on its own. Restoring presets replaces all of them, so to restore everything, merge the files first (the layout entries are identical and the other IDs don't overlap).
+Halloween presets (IDs 1–8) live in `el-dorado-halloween-presets.json`, Thanksgiving presets (IDs 43–50) in `el-dorado-thanksgiving-presets.json`, winter and Christmas presets (IDs 52–82) in `el-dorado-winter-presets.json`, and everything else in `el-dorado-primary-presets.json`. Every file includes the layout presets (37–42), so each works on its own. Restoring presets replaces all of them, so to restore everything, merge the files first (the layout entries are identical and the other IDs don't overlap).
 
 ### Thanksgiving (IDs 43–50)
 
@@ -66,7 +66,7 @@ Oranges, maroons, browns and harvest gold, with slow effects and 4–6 s crossfa
 - Browns on LEDs look like dim amber or chestnut. They read best next to the brighter oranges.
 - **51 Lights Off** turns the lights off. It's in every presets file, so the 11 PM timer works whichever file is restored.
 
-### Winter & Christmas (IDs 52–72)
+### Winter & Christmas (IDs 52–82)
 
 Ice white, pale blue, azure and navy, with no warm colors and 5–6 s crossfades.
 
@@ -87,7 +87,23 @@ Ice white, pale blue, azure and navy, with no warm colors and 5–6 s crossfades
 **Parts of North and West dark:** 63–71 are copies of 52–60, in the same order, named "(Partial)". The effect runs on LEDs 122–969 as segment 0. The first half of North (0–121) is segment 1, switched off. The first quarter of West (720–781) is segment 2, a switched-off Solid segment that overlaps segment 0 and blacks it out, so the effect continues in step on the far side. Keep segment 2 on Solid and above segment 0 in number. **72 Winter (Partial)** loops all nine, 3 min each with 6 s crossfades. Applying any of 52–60 lights the whole house again.
 
 - Keep **Cool** ticked on First Snow (53 and 64). Without it, Twinklefox shifts warm as each twinkle fades.
-- To run one of these shows at sunset, restore the winter presets and set the sunset timer's preset to 61, 62 or 72.
+- To run one of these shows at sunset, restore the winter presets and set the sunset timer's preset to 61, 62, 72, 81 or 82.
+
+**Retro C9 (73–82):** tacky multicolor versions of Icy C9, same bulb size and spacing (2 LEDs lit, 3 dark). Colors repeat red, blue, yellow, green. Each preset uses several overlapping segments with Grouping 2 and a wide Spacing, offset so their bulbs interleave; one segment per color plus one for the ice-white set.
+
+| ID | Name | Notes |
+|---|---|---|
+| 73 | Retro C9 Bulbs | Static: every bulb colored, red → blue → yellow → green |
+| 74 | Retro C9 Twin Strand | Static: colored bulbs alternate with ice-white bulbs, like a two-strand string |
+| 75 | Retro C9 Flip | Blink: the colored set and the ice-white set take turns, about 2.5 s each |
+| 76 | Retro C9 Fade | Fade: the two sets slowly crossfade into each other (about 6.5 s cycle) |
+| 77–80 | (Partial) | Copies of 73–76 with the North/West blackout. North off and West off are the last two segments, so they stay above the effect segments |
+| 81 | **Retro Christmas** | Looping playlist: 73 → 75 → 74 → 76, 3 min each |
+| 82 | **Retro Christmas (Partial)** | Same, using 77–80 |
+
+- The ice-white segment's brightness is 170 so it doesn't drown out the colors; raise it if you want brighter whites.
+- Flip and Fade stay in step because every segment runs off the same clock. The white segment's colors are swapped (black first, ice second), so it's lit while the colors are dark.
+- To change the speed, set the same Speed on all five segments.
 
 ## Schedule (North controller)
 
