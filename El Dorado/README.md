@@ -2,6 +2,8 @@
 
 Permanent addressable lighting on the house, driven by WLED. Two of four sections are installed (side and front). Both act as **one virtual strip of 465 LEDs**, controlled from the side controller.
 
+> **⚠️ The 11 PM "Lights Off" must always keep working.** Any change to configs, presets or firmware, and any reboot, must leave it intact. Check the list under [Keeping 11 PM Lights Off working](#keeping-11-pm-lights-off-working) after every change.
+
 ## Hardware
 
 | Section | Controller | IP | Power | Length | LEDs (ICs) | Outputs |
@@ -107,6 +109,21 @@ Ice white, pale blue, azure and navy, with no warm colors and 5–6 s crossfades
 - The ice-white segment's brightness is 170 so it doesn't drown out the colors; raise it if you want brighter whites.
 - Flip and Fade stay in step because every segment runs off the same clock. The white segment's colors are swapped (black first, ice second), so it's lit while the colors are dark.
 - To change the speed, set the same Speed on all five segments.
+
+## Keeping 11 PM Lights Off working
+
+At 11 PM, North applies preset 51, which turns North off. North then stops sending DDP data. About 2.5 s later, East, South and West leave live mode and fall back to **their own** state. If that state is on, those sections light up on their own and stay lit all night.
+
+This happened on Dec 9, 2026. East, South and West were rebooted at about 10 PM to apply a config change. They had **Turn LEDs on after power up** enabled (`"def":{"on":true}`), so they came back on. After 11 PM they showed their default amber at 50% until morning.
+
+Everything below has to stay true:
+
+1. **North:** timer at 23:00 applies preset 51, every day, all year (Config → Time & Macros). Check it after any edit to `el-dorado-north-side-wled-cfg.json`, because timer order is easy to get wrong (see Schedule).
+2. **North:** the time server stays on and the clock is right (check `time` in /json/info). The timer can't fire without the correct time.
+3. **Every presets file contains preset 51 Lights Off** (`{"n": "Lights Off", "on": false}`). Restoring presets replaces all of them, so a file without 51 breaks the timer.
+4. **East, South and West boot off:** `"def":{"on":false}` in their config (LED Preferences → Turn LEDs on after power up: unchecked). They still show the master's DDP data while off, so this doesn't affect the shows.
+5. **After rebooting or power-cycling East, South or West,** check that their /json/state shows `"on": false`. If one is on, turn it off.
+6. **North's sync settings:** don't rely on them. The receivers don't get North's on/off over UDP sync; they only go dark because DDP stops and their own state is off.
 
 ## Schedule (North controller)
 
