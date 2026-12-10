@@ -42,6 +42,7 @@ To control the whole house, use the **side controller**. The front's own UI only
 - The per-LED value is 185 W ÷ 24 V ÷ number of ICs. The cap is about 80% of the PSU's rating, so the limiter only kicks in as protection.
 - To dim the lights, use the brightness slider or each preset's brightness, not the cap.
 - As far as I know, WLED leaves virtual (DDP) outputs out of its power estimate, so the side budgets only its own 245 LEDs.
+- **East, South and West have Force max brightness on** (Sync Interfaces → Realtime). Without it they scale the master's DDP data by their own brightness, which is 128 (50%) after every reboot.
 
 ## Presets (side controller)
 
@@ -101,6 +102,8 @@ Ice white, pale blue, azure and navy, with no warm colors and 5–6 s crossfades
 | 81 | **Retro Christmas** | Looping playlist: 73 → 75 → 74 → 76, 3 min each |
 | 82 | **Retro Christmas (Partial)** | Same, using 77–80 |
 
+- 59, 70 and 73–80 run at full brightness (255). They light only 40% of the LEDs, mostly in single colors, so they stay far below the power cap.
+- Yellow is (255, 210, 0). Color gamma (2.8) is on, so in-between values come out much darker: (255, 170, 0) shows as orange.
 - The ice-white segment's brightness is 170 so it doesn't drown out the colors; raise it if you want brighter whites.
 - Flip and Fade stay in step because every segment runs off the same clock. The white segment's colors are swapped (black first, ice second), so it's lit while the colors are dark.
 - To change the speed, set the same Speed on all five segments.
@@ -208,4 +211,4 @@ Bay Area air quality: shift the house’s color with the local AQI during wildfi
 - All effect presets cover segment 0 = 0–970. Northern Lights 2 (27), Desert Sky (36) and preset 8 keep North on segment 0 and now run segment 1 over East + South + West (245–970).
 - Layout presets: 37 Whole House (one segment), 38 Split (four segments), 39 North Only, 40 East Only, 41 South Only, 42 West Only.
 - Reserve the South and West IPs in the router, same as East.
-- South's Max current is now 12,000 mA, matching the others.
+- South's and West's Max current is 12,000 mA, matching the others. Their LED current is 32 mA, the same as North (same 24 V strips). WLED's default of 55 mA made the limiter dim full white about 15% early.

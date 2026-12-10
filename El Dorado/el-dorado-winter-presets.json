@@ -1036,7 +1036,7 @@
         "transition": 50
     },
     "59": {
-        "bri": 180,
+        "bri": 255,
         "mainseg": 0,
         "n": "Icy C9 Bulbs",
         "on": true,
@@ -3034,7 +3034,7 @@
         "transition": 50
     },
     "70": {
-        "bri": 180,
+        "bri": 255,
         "mainseg": 0,
         "n": "Icy C9 Bulbs (Partial)",
         "on": true,
@@ -3543,7 +3543,7 @@
         }
     },
     "73": {
-        "bri": 180,
+        "bri": 255,
         "mainseg": 0,
         "n": "Retro C9 Bulbs",
         "on": true,
@@ -3649,7 +3649,7 @@
                 "col": [
                     [
                         255,
-                        170,
+                        210,
                         0
                     ],
                     [
@@ -3820,7 +3820,7 @@
         "transition": 50
     },
     "74": {
-        "bri": 180,
+        "bri": 255,
         "mainseg": 0,
         "n": "Retro C9 Twin Strand",
         "on": true,
@@ -3926,7 +3926,7 @@
                 "col": [
                     [
                         255,
-                        170,
+                        210,
                         0
                     ],
                     [
@@ -4140,7 +4140,7 @@
         "transition": 50
     },
     "75": {
-        "bri": 180,
+        "bri": 255,
         "mainseg": 0,
         "n": "Retro C9 Flip",
         "on": true,
@@ -4246,7 +4246,7 @@
                 "col": [
                     [
                         255,
-                        170,
+                        210,
                         0
                     ],
                     [
@@ -4460,7 +4460,7 @@
         "transition": 50
     },
     "76": {
-        "bri": 180,
+        "bri": 255,
         "mainseg": 0,
         "n": "Retro C9 Fade",
         "on": true,
@@ -4566,7 +4566,7 @@
                 "col": [
                     [
                         255,
-                        170,
+                        210,
                         0
                     ],
                     [
@@ -4780,7 +4780,7 @@
         "transition": 50
     },
     "77": {
-        "bri": 180,
+        "bri": 255,
         "mainseg": 0,
         "n": "Retro C9 Bulbs (Partial)",
         "on": true,
@@ -4886,7 +4886,7 @@
                 "col": [
                     [
                         255,
-                        170,
+                        210,
                         0
                     ],
                     [
@@ -5143,7 +5143,7 @@
         "transition": 50
     },
     "78": {
-        "bri": 180,
+        "bri": 255,
         "mainseg": 0,
         "n": "Retro C9 Twin Strand (Partial)",
         "on": true,
@@ -5249,7 +5249,7 @@
                 "col": [
                     [
                         255,
-                        170,
+                        210,
                         0
                     ],
                     [
@@ -5549,7 +5549,7 @@
         "transition": 50
     },
     "79": {
-        "bri": 180,
+        "bri": 255,
         "mainseg": 0,
         "n": "Retro C9 Flip (Partial)",
         "on": true,
@@ -5655,7 +5655,7 @@
                 "col": [
                     [
                         255,
-                        170,
+                        210,
                         0
                     ],
                     [
@@ -5955,7 +5955,7 @@
         "transition": 50
     },
     "80": {
-        "bri": 180,
+        "bri": 255,
         "mainseg": 0,
         "n": "Retro C9 Fade (Partial)",
         "on": true,
@@ -6061,7 +6061,7 @@
                 "col": [
                     [
                         255,
-                        170,
+                        210,
                         0
                     ],
                     [
